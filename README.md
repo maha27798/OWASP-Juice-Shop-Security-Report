@@ -1,59 +1,32 @@
-# 🛡️ OWASP Juice Shop Security Assessment
+# OWASP Juice Shop: Web Application Security Assessment
 
-This repository contains the complete documentation, evidence, and scan results from a web application security assessment conducted on the **OWASP Juice Shop**.  
-It was performed as part of the **Cybersecurity Internship Program (Week 1)** to demonstrate practical vulnerability analysis, OWASP ZAP usage, and structured technical reporting.
+Security assessment of a local OWASP Juice Shop instance using automated scanning
+(OWASP ZAP) and manual testing, documented as a structured report.
 
----
+## Scope
+- Local instance of OWASP Juice Shop (intentionally vulnerable app, lab use only)
+- Reconnaissance: ZAP Spider and AJAX Spider
+- Automated scanning and alert review
+- Manual testing: [list ONLY what you actually tested]
 
-## 👩‍💻 Author Information
+## Summary of findings
 
-| Field | Details |
-|-------|---------|
-| **Name** | Maha Fatima |
-| **Intern ID** | DHC-345 |
-| **Project Duration** | Week 1 – November 2025 |
-| **Tools Used** | OWASP ZAP, Juice Shop, Browser DevTools, CTF CLI |
+| ID | Finding | Severity | CVSS |
+|----|---------|----------|------|
+| F-01 | [finding] | [High] | [x.x] |
+| F-02 | [finding] | [Medium] | [x.x] |
+| F-03 | [finding] | [...] | [...] |
 
----
+Full details, evidence, and remediation: [Full report](Week1_Security_Assessment_Report.md)
 
-## 🎯 Objective
+## Tools
+OWASP ZAP [version], Juice Shop, Browser DevTools
 
-To perform a controlled, local security assessment of OWASP Juice Shop using both **manual testing** and **automated scanning**.  
-The focus was on discovering vulnerabilities, capturing technical evidence, and producing a **professional security report**.
+## Repository contents
+- `Week1_Security_Assessment_Report.md`: full report
+- `screenshots/`: evidence
+- `zap_scan_results/`: ZAP report export
+- `evidence_notes/`: working notes
 
----
-
-## 🧪 Scope of Work
-
-- Setup & configuration of OWASP Juice Shop locally  
-- Reconnaissance using **ZAP Spider** & **AJAX Spider**  
-- Automated vulnerability scanning & evidence collection  
-- Manual testing for:
-  - XSS  
-  - SQLi  
-  - Input validation flaws  
-- Structured documentation & indexing of all findings  
-
----
-
-## 📊 Summary of Findings
-
-| Vulnerability | Severity | Description |
-|--------------|----------|-------------|
-| **Sensitive Info Exposure** | 🔴 High | Dashboard displays user data without access control |
-| **Info Disclosure** | 🟠 Medium | Session token exposed in URL (identified via ZAP scan) |
-| **Error Handling Issue** | 🟢 Low | Improper rendering of JavaScript object (`[object Object]`) |
-
----
-
-## ⚙️ Tools & Technologies
-
-| Tool / Technology | Purpose |
-|-------------------|---------|
-| **OWASP ZAP v2.11.1** | Automated scanning, spidering, alert generation |
-| **Juice Shop (Localhost)** | Vulnerable testing application |
-| **CTF CLI / Browser DevTools** | Manual payload execution & validation |
-| **Markdown Reports** | Professional documentation |
-
----
-
+## Disclaimer
+Performed on a local, intentionally vulnerable application for educational purposes.
